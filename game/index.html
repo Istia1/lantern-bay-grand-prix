@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lantern Bay Grand Prix — Kart Racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Lantern Bay Grand Prix kart racing game"></canvas>
+  <div id="touch" aria-hidden="true">
+    <div class="cluster left">
+      <button id="t-left" type="button">&#9664;</button>
+      <button id="t-right" type="button">&#9654;</button>
+    </div>
+    <div class="cluster right">
+      <button id="t-drift" type="button">DRIFT</button>
+      <button id="t-item" type="button">ITEM</button>
+      <button id="t-brake" type="button">BRAKE</button>
+      <button id="t-gas" type="button">GAS</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
